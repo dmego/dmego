@@ -22,31 +22,31 @@
 <img src="https://komarev.com/ghpvc/?username=dmego" alt="dmego" />
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C321%20hrs%2013%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C321%20hrs%2052%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-462%20hrs%2030%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.31%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.35%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 363.3 kB Used in GitHub's Storage 
+> 📦 364.6 kB Used in GitHub's Storage 
  > 
-> 🏆 1,791 Contributions in the Year 2026
+> 🏆 1,818 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
 > 📜 37 Public Repositories 
  > 
-> 🔑 22 Private Repositories 
+> 🔑 23 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1532 commits        ██████░░░░░░░░░░░░░░░░░░░   23.52 % 
-🌆 Daytime                3039 commits        ████████████░░░░░░░░░░░░░   46.66 % 
-🌃 Evening                909 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.96 % 
-🌙 Night                  1033 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.86 % 
+🌞 Morning                1535 commits        ██████░░░░░░░░░░░░░░░░░░░   23.47 % 
+🌆 Daytime                3049 commits        ████████████░░░░░░░░░░░░░   46.63 % 
+🌃 Evening                921 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.08 % 
+🌙 Night                  1034 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.81 % 
 ```
 
 
@@ -56,21 +56,21 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    23 hrs 27 mins      ████████████████████████░   96.02 % 
-Markdown                 53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.67 % 
-YAML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+Other                    23 hrs 45 mins      ████████████████████████░   94.46 % 
+Markdown                 1 hr 12 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.81 % 
+XML                      6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.42 % 
+YAML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
 Bash                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
-HTML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
 
 🔥 Editors: 
-DeepSeekHarness          7 hrs 18 mins       ███████░░░░░░░░░░░░░░░░░░   29.93 % 
-MicrosoftEdge            7 hrs 2 mins        ███████░░░░░░░░░░░░░░░░░░   28.81 % 
-Antigravity              3 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.91 % 
-Edge                     3 hrs 14 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.25 % 
-iTerm2                   1 hr 38 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.72 % 
+MicrosoftEdge            7 hrs 29 mins       ███████░░░░░░░░░░░░░░░░░░   29.79 % 
+DeepSeekHarness          5 hrs 53 mins       ██████░░░░░░░░░░░░░░░░░░░   23.41 % 
+Antigravity              4 hrs 41 mins       █████░░░░░░░░░░░░░░░░░░░░   18.66 % 
+Edge                     3 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.52 % 
+iTerm2                   1 hr 45 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.99 % 
 
 💻 Operating System: 
-Mac                      24 hrs 25 mins      █████████████████████████   100.00 % 
+Mac                      25 hrs 9 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -80,7 +80,7 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 30/11/2026 21:06:46 UTC
+ Last Updated on 02/12/2026 05:39:51 UTC
 <!--END_SECTION:waka-->
 
 ---
